@@ -17,6 +17,7 @@ const { Content } = await render(post);
 <BlogPostLayout
   title={post.data.title}
   date={post.data.pubDate.toISOString()}
+  lang={post.data.lang}
   tags={post.data.tags}
   description={post.data.description}
 >

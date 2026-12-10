@@ -65,6 +65,11 @@ img { display: block; max-width: 100%; height: auto; }
 .bio { margin-top: 1.75rem; max-width: 79ch; }
 .bio p + p { margin-top: .65rem; }
 .bio a, .study-papers a { font-weight: 700; }
+.blog-prose { font-size: 1rem; line-height: 1.9; overflow-wrap: break-word; }
+.blog-prose > * + * { margin-top: 1em; }
+.blog-prose ol { list-style: decimal; padding-inline-start: 1.7em; }
+.blog-prose li + li { margin-top: .4em; }
+.blog-prose a { text-decoration: underline; }
 .home-section, .content-section { margin-top: 2.6rem; }
 .section-heading, .page-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; }
 .section-heading, .content-section > h2 { padding-bottom: .65rem; border-bottom: 1px solid var(--rule); }

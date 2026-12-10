@@ -11,17 +11,14 @@ const posts = (await getCollection('blog')).sort(
 );
 ---
 
-<PageLayout title={`${profile.name} - Blog`} description="Notes on research, engineering, and learning">
+<PageLayout title={`${profile.name} - Blog`} description="Research ideas and personal notes on AI by Tengfeng Lin.">
   <h1 class="mb-4 text-2xl font-bold text-[var(--color-text)]">Blog</h1>
-  <p class="mb-8 max-w-3xl leading-relaxed text-[var(--color-text-secondary)]">
-    I write short notes about research ideas, engineering practices, and lessons from building
-    systems in academia and industry.
-  </p>
 
   <div class="space-y-4">
     {posts.map((post) => (
       <BlogPostCard
         title={post.data.title}
+        lang={post.data.lang}
         description={post.data.description}
         pubDate={post.data.pubDate}
         tags={post.data.tags}
