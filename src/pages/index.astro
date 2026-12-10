@@ -9,13 +9,16 @@ import NewsTimeline from '../components/NewsTimeline.astro';
 import publications from '../data/publications.json';
 import { withBase } from '../lib/paths';
 const selected = publications.filter(paper => ['f2crowd', 'crowdsph', 'crash-risk', 'pedestrian-conflicts'].includes(paper.id));
+const masters = education.find(entry => entry.degree.startsWith('M.S.'));
 const internshipAdvisor = education.find(entry => entry.internshipAdvisor)?.internshipAdvisor;
 ---
 <PageLayout title={`${profile.name} · Academic homepage`} description={profile.bio}>
   <ProfileIntro />
   <div class="bio">
     <p>{profile.bio}</p>
-    <p>I am a doctoral candidate at KAIST, advised by <a href={profile.advisorUrl}>{profile.advisor}</a>. I hold a master’s degree from KAIST and a bachelor’s degree from the Technion, both in civil and environmental engineering.{internshipAdvisor && <> My undergraduate internship at the Technion was supervised by <a href={internshipAdvisor.url}>{internshipAdvisor.name}</a>.</>}</p>
+    <p>I am a doctoral candidate at KAIST, advised by <a href={profile.advisorUrl}>{profile.advisor}</a>.
+      I hold a master’s degree in civil and environmental engineering from KAIST{masters?.advisor && <>, where <a href={masters.advisorUrl}>{masters.advisor}</a> supervised my research</>}.
+      I earned my bachelor’s degree in the same field at the Technion{internshipAdvisor && <>, where <a href={internshipAdvisor.url}>{internshipAdvisor.name}</a> supervised my undergraduate internship</>}.</p>
   </div>
   <NewsTimeline />
   <section class="home-section" aria-labelledby="research-heading">
