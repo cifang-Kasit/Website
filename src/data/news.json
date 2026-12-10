@@ -5,14 +5,38 @@
     "works": [
       {
         "label": "F2Crowd",
-        "id": "f2crowd"
+        "href": "/publications/#f2crowd"
       },
       {
         "label": "CrowdSPH",
-        "id": "crowdsph"
+        "href": "/publications/#crowdsph"
       }
     ],
-    "text": "were accepted at the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)."
+    "emphasis": "were accepted",
+    "text": "at the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)."
+  },
+  {
+    "date": "2026-12",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "manuscript on repairing household travel survey records",
+        "href": "/publications/#travel-surveys"
+      }
+    ],
+    "emphasis": "is under review.",
+    "text": ""
+  },
+  {
+    "date": "2026-12",
+    "lead": "Our PhysMamba-Flow paper was accepted for",
+    "works": [
+      {
+        "label": "HKSTS 2026",
+        "href": "https://hksts.org/en/conference/30th_conference/"
+      }
+    ],
+    "text": "in Hong Kong on December 14–15."
   },
   {
     "date": "2026-11",
@@ -20,20 +44,75 @@
     "works": [
       {
         "label": "study of perceived cycling safety",
-        "id": "spatial-bias"
+        "href": "/publications/#spatial-bias"
       }
     ],
     "text": "was published online in Travel Behaviour and Society."
+  },
+  {
+    "date": "2026-08",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "conference paper on probabilistic pedestrian conflict prediction",
+        "href": "https://cdn.techno-press.org/i-asem/publication_conf/structures26/7.SM/0164.pdf"
+      }
+    ],
+    "text": "appeared in the Structures26 proceedings."
+  },
+  {
+    "date": "2026-07",
+    "lead": "The APTE 2026 program in Jeju listed our talk on",
+    "works": [
+      {
+        "label": "estimating crash risk from predicted conflicts",
+        "href": "/publications/#crash-risk"
+      }
+    ],
+    "text": "and our PhysMamba-Flow poster on crowd simulation. I also served on the technical program committee."
   },
   {
     "date": "2026-07",
     "lead": "Our",
     "works": [
       {
-        "label": "paper on estimating crash risk from predicted conflicts",
-        "id": "crash-risk"
+        "label": "paper on advanced air mobility noise",
+        "href": "/publications/#air-mobility"
+      }
+    ],
+    "text": "appeared in the July issue of Transportation Research Record."
+  },
+  {
+    "date": "2026-07",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "paper on motion prediction and extreme value theory",
+        "href": "/publications/#crash-risk"
       }
     ],
     "text": "was published online in Analytic Methods in Accident Research."
+  },
+  {
+    "date": "2026-05",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "VR and EEG study of cyclist safety",
+        "href": "/publications/#cyclist-safety"
+      }
+    ],
+    "text": "appeared in the May volume of Accident Analysis & Prevention."
+  },
+  {
+    "date": "2026-04",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "study of pedestrian conflicts at unsignalized intersections",
+        "href": "/publications/#pedestrian-conflicts"
+      }
+    ],
+    "text": "appeared in the April issue of IEEE Transactions on Intelligent Transportation Systems."
   }
 ]

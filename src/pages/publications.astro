@@ -3,7 +3,7 @@ import PageLayout from '../layouts/PageLayout.astro';
 import PublicationCard from '../components/PublicationCard.astro';
 import profile from '../data/profile.json';
 import publications from '../data/publications.json';
-const sections = ['Journal articles', 'Conference papers', 'Conference presentations', 'Manuscripts in preparation'];
+const sections = ['Journal articles', 'Conference papers', 'Conference presentations', 'Manuscripts under review'];
 const anchor = (s: string) => s.toLowerCase().replaceAll(' ', '-');
 ---
 <PageLayout title={`Publications · ${profile.name}`} description="Journal articles, conference papers, presentations, and manuscripts by Tengfeng Lin.">

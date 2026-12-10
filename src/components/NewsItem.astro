@@ -9,6 +9,6 @@ const dateLabel = new Intl.DateTimeFormat('en', { month: 'short', year: 'numeric
 <li class="news-item">
   <time datetime={item.date}>{dateLabel}</time>
   <p>{item.lead && `${item.lead} `}{item.works.map((work, i) => (
-    <>{i > 0 && ' and '}<a href={withBase(`/publications/#${work.id}`)}>{work.label}</a></>
-  ))}{' '}{item.text}</p>
+    <>{i > 0 && ' and '}<a href={work.href.startsWith('/') ? withBase(work.href) : work.href}>{work.label}</a></>
+  ))}{item.emphasis && <>{' '}<strong class="news-emphasis">{item.emphasis}</strong></>}{item.text && ` ${item.text}`}</p>
 </li>

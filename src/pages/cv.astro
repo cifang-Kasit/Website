@@ -38,7 +38,7 @@ import { withBase } from '../lib/paths';
     ))}</ul>
   </CVSection>
   <CVSection title="Patent application">
-    <div class="timeline-entry"><span class="date">{cv.patent.date}</span><div><h3>{cv.patent.title}</h3><p>{cv.patent.inventors}</p><p class="detail">{cv.patent.number}</p></div></div>
+    <div class="timeline-entry"><span class="date">{cv.patent.date}</span><div><h3>{cv.patent.title}</h3><p>{cv.patent.inventors.split(' and ').map((name, i) => <>{i > 0 && ' and '}{name === profile.name ? <strong class="owner-name">{name}</strong> : name}</>)}</p><p class="detail">{cv.patent.number}</p></div></div>
   </CVSection>
   <CVSection title="Academic service">
     <div class="timeline-entry"><span class="date">{cv.committee.dates}</span><div><h3>{cv.committee.title}</h3><p>{cv.committee.institution}</p></div></div>

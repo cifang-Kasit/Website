@@ -3,7 +3,7 @@ import profile from '../data/profile.json';
 import { withBase } from '../lib/paths';
 ---
 <footer class="container site-footer">
-  <span>© {new Date().getFullYear()} {profile.name}</span>
+  <span>© {new Date().getFullYear()} <span class="owner-name">{profile.name}</span></span>
   <nav aria-label="Additional pages">
     <a href={withBase('/projects/')}>Projects</a>
     <a href={withBase('/blog/')}>Blog</a>

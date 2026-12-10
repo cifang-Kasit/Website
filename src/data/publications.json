@@ -125,13 +125,13 @@
   },
   {
     "id": "travel-surveys",
-    "group": "Manuscripts in preparation",
+    "group": "Manuscripts under review",
     "authors": "Kervin Joshua Lucas, Tengfeng Lin, Junyuk Lee, and Inhi Kim",
     "year": "2026",
     "title": "Axiom-Compliant Repair of Household Travel Survey Records with Neurosymbolic Imputation",
     "corresponding": [
       "Inhi Kim"
     ],
-    "status": "In preparation"
+    "status": "Under review"
   }
 ]
