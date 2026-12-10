@@ -26,28 +26,40 @@
     ]
   },
   {
-    "id": "pedestrian-conflicts",
-    "title": "Predicting pedestrian conflicts",
-    "subtitle": "Pedestrian–vehicle interactions at intersections",
-    "summary": "A pedestrian and a turning vehicle may reach the same lane at different times. My doctoral work uses predicted arrival times and distributions of possible paths to estimate when that encounter could become a conflict.",
-    "caption": "The dissertation links lane-level arrival times, probabilistic trajectories, and crash risk estimation.",
-    "alt": "Dissertation overview linking CCTV trajectories to deterministic PLTTC, probabilistic SPTTC, and PLGT with extreme value theory.",
-    "width": 3900,
-    "height": 2328,
+    "id": "lane-based-ttc",
+    "title": "PLTTC · Arrival times at a crossing",
+    "subtitle": "Predicting pedestrian conflicts at unsignalized intersections",
+    "summary": "Can we identify a risky crossing before a pedestrian steps into the road? We use observed trajectories to predict when the pedestrian and the vehicle will reach the same lane. The difference in arrival times provides an early measure of conflict. At the Sejong site, PLTTC reached an area under the precision–recall curve of 0.92 for long-distance encounters.",
+    "caption": "Figure 5 shows how observed trajectories feed the arrival-time model and how its predictions are used to assess crossing risk.",
+    "alt": "PLTTC flowchart connecting video preprocessing, trajectory extraction, arrival-time prediction, and pedestrian risk evaluation.",
+    "width": 1349,
+    "height": 1019,
     "papers": [
-      "pedestrian-conflicts",
       "lane-based-ttc"
     ]
   },
   {
+    "id": "pedestrian-conflicts",
+    "title": "SPTTC · The probability of a crossing conflict",
+    "subtitle": "Accounting for uncertainty in pedestrian and vehicle motion",
+    "summary": "Several paths may be plausible for a pedestrian approaching a crossing. We predict where the pedestrian and the vehicle might be at successive times and use the overlap of their occupancy maps to estimate the probability and timing of a conflict. With the BiTraP trajectory model, conflict-prediction F1 ranged from 0.77 to 0.83 across the five site and lighting conditions.",
+    "caption": "Figure 2 follows one pedestrian–vehicle pair. The predicted occupancy maps overlap in panel (c), and panel (d) shows where a collision is most likely at that future instant.",
+    "alt": "Four panels show a pedestrian grid cell, predicted pedestrian occupancy, its overlap with vehicle occupancy, and the resulting collision probability map.",
+    "width": 1452,
+    "height": 1620,
+    "papers": [
+      "pedestrian-conflicts"
+    ]
+  },
+  {
     "id": "crash-risk",
-    "title": "Estimating crash risk from conflicts",
-    "subtitle": "Motion prediction and extreme value theory",
-    "summary": "Crashes are rare, but near misses occur often enough to study. We combine predicted pedestrian–vehicle gaps with signal timing and extreme value models to estimate crash risk at signalized intersections.",
-    "caption": "Video tracking, conflict extraction, signal timing, and extreme value modeling form the four stages of the analysis.",
-    "alt": "Four-stage workflow from CCTV trajectories through predicted lane-based gap time to a cycle-level crash risk estimate.",
-    "width": 2400,
-    "height": 914,
+    "title": "PLGT · From traffic conflicts to crash frequency",
+    "subtitle": "Estimating pedestrian crash risk at signalized intersections",
+    "summary": "What can near misses recorded over a few days tell us about annual crash frequency? We predict the time gap between pedestrians and vehicles in a shared lane and fit extreme value models to conflicts grouped by signal cycle. Using 50 hours of video at each of two Daejeon intersections, the non-stationary block maxima model gave estimates closest to the recorded annual crash frequencies.",
+    "caption": "Figure 2 traces the analysis from video tracking and conflict measures through traffic-signal data to four extreme value models for crash risk.",
+    "alt": "PLGT framework with four stages for video tracking, extracting conflict events, adding signal-cycle data, and estimating crash risk with extreme value models.",
+    "width": 1850,
+    "height": 2157,
     "papers": [
       "crash-risk"
     ]
