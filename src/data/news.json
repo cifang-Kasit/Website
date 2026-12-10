@@ -1,56 +1,39 @@
 [
   {
-    "date": "11/01/2025",
-    "content": "Submitted a journal manuscript on integrating deep learning-based motion prediction with extreme value theory for crash risk estimation.",
-    "paperTitle": "Integrating Deep Learning-Based Motion Prediction into Extreme Value Theory: Incorporating Motion Heterogeneity and Interaction Behavior into Crash Risk Estimation",
-    "paperUrl": null,
-    "venue": "Analytic Methods in Accident Research",
-    "venueUrl": null,
-    "badge": null
+    "date": "2026-12",
+    "lead": "",
+    "works": [
+      {
+        "label": "F2Crowd",
+        "id": "f2crowd"
+      },
+      {
+        "label": "CrowdSPH",
+        "id": "crowdsph"
+      }
+    ],
+    "text": "were accepted at the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)."
   },
   {
-    "date": "10/21/2025",
-    "content": "Paper accepted at Transportation Research Interdisciplinary Perspectives on a novel surrogate safety metric for pedestrian potential risk evaluation.",
-    "paperTitle": "Predicted Lane-based Time to Collision: A Novel Surrogate Safety Measure for Pedestrian Potential Risk Evaluation at Non-Signalized Intersections",
-    "paperUrl": null,
-    "venue": "Transportation Research Interdisciplinary Perspectives",
-    "venueUrl": null,
-    "badge": null
+    "date": "2026-11",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "study of perceived cycling safety",
+        "id": "spatial-bias"
+      }
+    ],
+    "text": "was published online in Travel Behaviour and Society."
   },
   {
-    "date": "01/06/2025",
-    "content": "Presented a lectern-session paper at Transportation Research Board Annual Meeting.",
-    "paperTitle": "A Surrogate Safety Measure at Non-signalized Intersections Based on Probability Trajectory Prediction",
-    "paperUrl": null,
-    "venue": "TRB Annual Meeting",
-    "venueUrl": "https://www.trb.org/AnnualMeeting/AnnualMeeting.aspx",
-    "badge": null
-  },
-  {
-    "date": "10/23/2023",
-    "content": "Presented large-scale road network traffic speed prediction work at the 34th KKHTCNN Symposium on Civil Engineering.",
-    "paperTitle": "A Comprehensive Dynamic Spatial-Temporal Deep Learning Framework for Predicting Traffic Speed based on Large-Scale Road Networks",
-    "paperUrl": null,
-    "venue": "34th KKHTCNN Symposium on Civil Engineering",
-    "venueUrl": null,
-    "badge": null
-  },
-  {
-    "date": "11/01/2021",
-    "content": "Won third prize in Transportation Research Board Data Challenge 2022.",
-    "paperTitle": null,
-    "paperUrl": null,
-    "venue": null,
-    "venueUrl": null,
-    "badge": null
-  },
-  {
-    "date": "08/01/2020",
-    "content": "Started master program in Civil and Environmental Engineering at KAIST.",
-    "paperTitle": null,
-    "paperUrl": null,
-    "venue": null,
-    "venueUrl": null,
-    "badge": null
+    "date": "2026-07",
+    "lead": "Our",
+    "works": [
+      {
+        "label": "paper on estimating crash risk from predicted conflicts",
+        "id": "crash-risk"
+      }
+    ],
+    "text": "was published online in Analytic Methods in Accident Research."
   }
 ]

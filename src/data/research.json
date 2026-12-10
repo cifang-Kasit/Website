@@ -76,5 +76,18 @@
     "papers": [
       "cyclist-safety"
     ]
+  },
+  {
+    "id": "spatial-bias",
+    "title": "Vision–language models and perceived cycling safety",
+    "subtitle": "Comparing human and model judgments of street views",
+    "summary": "Do vision–language models see the same risks on a street as people do? We compared four models with 150 volunteers using pairs of street views from Suzhou. The models tended to rate streets with open sky and greenery as safer and gave less weight to dedicated cycling infrastructure than the volunteers did.",
+    "caption": "Figure 1 from the Travel Behaviour and Society paper shows how street views were sampled, paired, rated by people and models, and analyzed for spatial patterns of disagreement.",
+    "alt": "Study framework linking Suzhou street-view images, paired cycling-safety judgments by volunteers and multimodal models, and spatial analysis.",
+    "width": 1661,
+    "height": 2602,
+    "papers": [
+      "spatial-bias"
+    ]
   }
 ]

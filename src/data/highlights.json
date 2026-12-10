@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Camera-based pedestrian safety at intersections",
+    "description": "From CCTV trajectories to conflict prediction and crash risk.",
+    "image": "intersection-safety",
+    "alt": "Research framework from CCTV video and tracked movements to PLTTC, SPTTC, and crash risk estimation.",
+    "width": 1180,
+    "height": 704,
+    "studies": [
+      {
+        "id": "lane-based-ttc",
+        "label": "PLTTC"
+      },
+      {
+        "id": "pedestrian-conflicts",
+        "label": "SPTTC"
+      },
+      {
+        "id": "crash-risk",
+        "label": "PLGT"
+      }
+    ]
+  },
+  {
+    "title": "Physics-informed crowd simulation",
+    "description": "How people anticipate encounters in open spaces and respond to pressure near exits.",
+    "image": "crowdsph",
+    "alt": "The CrowdSPH framework connects learned crowd density and pressure with pedestrian motion.",
+    "width": 1440,
+    "height": 911,
+    "studies": [
+      {
+        "id": "crowdsph",
+        "label": "CrowdSPH"
+      },
+      {
+        "id": "f2crowd",
+        "label": "F2Crowd"
+      }
+    ]
+  },
+  {
+    "title": "Multimodal safety assessment in virtual reality",
+    "description": "Linking riders’ brain activity, street features, and vehicle conflicts in a bicycle simulator.",
+    "image": "cyclist-safety",
+    "alt": "The VR bicycle simulator used to study cyclists’ responses to traffic.",
+    "width": 1440,
+    "height": 801,
+    "studies": [
+      {
+        "id": "cyclist-safety",
+        "label": "VR cycling study"
+      }
+    ]
+  },
+  {
+    "title": "Vision–language models for perceived safety",
+    "description": "How four models’ judgments of cycling safety compare with human ratings of the same streets.",
+    "image": "cycling-street-views",
+    "alt": "Two panoramic Suzhou street views compared in Figure 5 of the Travel Behaviour and Society paper.",
+    "width": 1080,
+    "height": 565,
+    "studies": [
+      {
+        "id": "spatial-bias",
+        "label": "Travel Behaviour and Society study"
+      }
+    ]
+  }
+]

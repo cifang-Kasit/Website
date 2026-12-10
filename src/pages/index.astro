@@ -3,11 +3,11 @@ import PageLayout from '../layouts/PageLayout.astro';
 import ProfileIntro from '../components/ProfileIntro.astro';
 import PublicationCard from '../components/PublicationCard.astro';
 import profile from '../data/profile.json';
-import research from '../data/research.json';
+import highlights from '../data/highlights.json';
+import NewsTimeline from '../components/NewsTimeline.astro';
 import publications from '../data/publications.json';
 import { withBase } from '../lib/paths';
-const spotlight = research.filter(topic => ['f2crowd', 'cyclist-safety'].includes(topic.id));
-const selected = publications.filter(paper => ['crowdsph', 'crash-risk', 'pedestrian-conflicts'].includes(paper.id));
+const selected = publications.filter(paper => ['f2crowd', 'crowdsph', 'crash-risk', 'pedestrian-conflicts'].includes(paper.id));
 ---
 <PageLayout title={`${profile.name} · Academic homepage`} description={profile.bio}>
   <ProfileIntro />
@@ -15,20 +15,26 @@ const selected = publications.filter(paper => ['crowdsph', 'crash-risk', 'pedest
     <p>{profile.bio}</p>
     <p>I am a doctoral candidate at KAIST, advised by <a href={profile.advisorUrl}>{profile.advisor}</a>. I hold a master’s degree from KAIST and a bachelor’s degree from the Technion, both in civil and environmental engineering.</p>
   </div>
+  <NewsTimeline />
   <section class="home-section" aria-labelledby="research-heading">
     <div class="section-heading"><h2 id="research-heading">Research highlights</h2><a href={withBase('/research/')}>All research <span aria-hidden="true">→</span></a></div>
     <div class="highlights">
-      {spotlight.map(topic => (
-        <a class="highlight" href={withBase(`/research/#${topic.id}`)}>
-          <div class="highlight-art"><img src={withBase(`/images/research/${topic.id}.webp`)} alt="" width={topic.width} height={topic.height} /></div>
-          <h3>{topic.title} <span aria-hidden="true">↗</span></h3>
-          <p>{topic.subtitle}</p>
-        </a>
+      {highlights.map(topic => (
+        <article class="highlight">
+          <a class="highlight-art" href={withBase(`/research/#${topic.studies[0].id}`)} aria-label={`Explore ${topic.title}`}>
+            <img src={withBase(`/images/research/${topic.image}.webp`)} alt={topic.alt} width={topic.width} height={topic.height} loading="lazy" />
+          </a>
+          <h3>{topic.title}</h3>
+          <p>{topic.description}</p>
+          <ul class="highlight-links" aria-label={`Studies on ${topic.title}`}>
+            {topic.studies.map(study => <li><a href={withBase(`/research/#${study.id}`)}>{study.label} <span aria-hidden="true">→</span></a></li>)}
+          </ul>
+        </article>
       ))}
     </div>
   </section>
   <section class="home-section" aria-labelledby="papers-heading">
-    <div class="section-heading"><h2 id="papers-heading">Selected publications</h2><a href={withBase('/publications/')}>All publications <span aria-hidden="true">→</span></a></div>
+    <div class="section-heading"><h2 id="papers-heading">Selected Publications</h2><a href={withBase('/publications/')}>All publications <span aria-hidden="true">→</span></a></div>
     <ul class="papers">{selected.map(paper => <PublicationCard paper={paper} linkToRecord />)}</ul>
   </section>
 </PageLayout>
