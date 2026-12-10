@@ -1,80 +1,137 @@
 [
   {
-    "title": "Evaluation of Pedestrian Future Conflict at Non-signalized Intersections based on Probabilistic Trajectory Prediction",
-    "authors": ["**Tengfeng Lin**", "Zhixiong Jin", "Hwasoo Yeo", "Inhi Kim"],
+    "id": "f2crowd",
+    "group": "Conference papers",
+    "authors": "Tengfeng Lin, Donghyun Kwon, Chuanbo Hua, Yeji Yoo, Majid Sarvi, and Inhi Kim",
+    "year": "2027",
+    "title": "F2Crowd: Forecast-Guided Interaction Forces for Crowd Simulation",
+    "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)",
+    "corresponding": [
+      "Inhi Kim"
+    ],
+    "status": "Accepted"
+  },
+  {
+    "id": "crowdsph",
+    "group": "Conference papers",
+    "authors": "Tengfeng Lin, Chuanbo Hua, Lurong Xu, Seunghee Park, Majid Sarvi, and Inhi Kim",
+    "year": "2027",
+    "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
+    "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)",
+    "corresponding": [
+      "Inhi Kim"
+    ],
+    "status": "Accepted"
+  },
+  {
+    "id": "spatial-bias",
+    "group": "Journal articles",
+    "authors": "Lurong Xu, Shuli Luo, Yizhen Yan, and Tengfeng Lin",
+    "year": "2027",
+    "title": "Spatial Bias in Multimodal Large Language Model Reasoning: Divergence from Human Perceptions of Cycling Safety",
+    "venue": "Travel Behaviour and Society",
+    "doi": "https://doi.org/10.1016/j.tbs.2026.101438",
+    "corresponding": [
+      "Shuli Luo"
+    ],
+    "details": "47, 101438"
+  },
+  {
+    "id": "crash-risk",
+    "group": "Journal articles",
+    "authors": "Tengfeng Lin, Tiantian Chen, and Inhi Kim",
+    "year": "2026",
+    "title": "Integrating Deep Learning-Based Motion Prediction into Extreme Value Theory: Incorporating Motion Heterogeneity and Interaction Behavior into Crash Risk Estimation",
+    "venue": "Analytic Methods in Accident Research",
+    "details": "51, 100439",
+    "doi": "https://doi.org/10.1016/j.amar.2026.100439",
+    "corresponding": [
+      "Inhi Kim"
+    ]
+  },
+  {
+    "id": "air-mobility",
+    "group": "Journal articles",
+    "authors": "Bortiorkor N. T. Alabi, Seunghwan Cha, Tengfeng Lin, Dawoon Jeong, Alexandra Suchshenko, Hwasoo Yeo, and Kunhee Choi",
+    "year": "2026",
+    "title": "Breaking the Sound Barrier: Investigating Noise Challenges in the Development of Advanced Air Mobility",
+    "venue": "Transportation Research Record",
+    "details": "2680(7), 562-581",
+    "doi": "https://doi.org/10.1177/03611981251393207",
+    "corresponding": [
+      "Bortiorkor N. T. Alabi"
+    ]
+  },
+  {
+    "id": "cyclist-safety",
+    "group": "Journal articles",
+    "authors": "Lurong Xu, Tengfeng Lin, Steve O'Hern, Alexa Delbosc, Zhuo Chen, Inhi Kim, and Shuli Luo",
+    "year": "2026",
+    "title": "When Feeling Safe Becomes Risky: A VR-EEG-Computer Vision Framework for Analyzing Cyclist Safety in Dynamic Traffic Environment",
+    "venue": "Accident Analysis & Prevention",
+    "details": "229, 108418",
+    "doi": "https://doi.org/10.1016/j.aap.2026.108418",
+    "corresponding": [
+      "Shuli Luo"
+    ]
+  },
+  {
+    "id": "pedestrian-conflicts",
+    "group": "Journal articles",
+    "authors": "Tengfeng Lin, Zhixiong Jin, Hwasoo Yeo, and Inhi Kim",
+    "year": "2026",
+    "title": "Evaluation of Pedestrian Future Conflict at Non-Signalized Intersections Based on Probabilistic Trajectory Prediction",
     "venue": "IEEE Transactions on Intelligent Transportation Systems",
-    "year": 2025,
-    "type": "journal",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
+    "details": "27(4), 4300-4314",
+    "doi": "https://doi.org/10.1109/TITS.2026.3661062",
+    "corresponding": [
+      "Inhi Kim"
+    ]
   },
   {
-    "title": "Predicted Lane-based Time to Collision: A Novel Surrogate Safety Measure for Pedestrian Potential Risk Evaluation at Non-Signalized Intersections",
-    "authors": ["**Tengfeng Lin**", "Zhixiong Jin", "Seongjin Choi", "Hwasoo Yeo"],
+    "id": "lane-based-ttc",
+    "group": "Journal articles",
+    "authors": "Tengfeng Lin, Zhixiong Jin, Seongjin Choi, and Hwasoo Yeo",
+    "year": "2025",
+    "title": "Predicted Lane-Based Time to Collision: A Novel Surrogate Safety Measure for Pedestrian Potential Risk Evaluation at Non-Signalized Intersections",
     "venue": "Transportation Research Interdisciplinary Perspectives",
-    "year": 2025,
-    "type": "journal",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
+    "details": "34, 101705",
+    "doi": "https://doi.org/10.1016/j.trip.2025.101705",
+    "corresponding": [
+      "Hwasoo Yeo"
+    ]
   },
   {
-    "title": "Vehiclectron: Estimating Road Vehicle's Cuboid using Deep Learning and Road Geometry Information in Mono-Vision Environment",
-    "authors": ["Byeongjoon Noh", "**Tengfeng Lin**", "Sungju Lee", "Taikyeong Jeong"],
+    "id": "vehicle-cuboids",
+    "group": "Journal articles",
+    "authors": "Byeongjoon Noh, Tengfeng Lin, Sungju Lee, and Taikyeong Jeong",
+    "year": "2023",
+    "title": "Deep Learning and Geometry Flow Vector Using Estimating Vehicle Cuboid Technology in a Monovision Environment",
     "venue": "Sensors",
-    "year": 2024,
-    "type": "journal",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
+    "details": "23(17), 7504",
+    "doi": "https://doi.org/10.3390/s23177504",
+    "corresponding": [
+      "Sungju Lee",
+      "Taikyeong Jeong"
+    ]
   },
   {
-    "title": "A Surrogate Safety Measure at Non-signalized Intersections Based on Probability Trajectory Prediction",
-    "authors": ["**Tengfeng Lin**", "Zhixiong Jin", "Hwasoo Yeo", "Inhi Kim"],
-    "venue": "Transportation Research Board Annual Meeting (Lectern Session)",
-    "year": 2025,
-    "type": "conference",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
-  },
-  {
+    "id": "predicted-ttc",
+    "group": "Conference presentations",
+    "authors": "Tengfeng Lin, Zhixiong Jin, Hwasoo Yeo, and Inhi Kim",
+    "year": "2024",
     "title": "Predicted Relative Time-to-Collision: Evaluating Pedestrian Potential Risk at Non-Signalized Intersections",
-    "authors": ["**Tengfeng Lin**", "Zhixiong Jin", "Hwasoo Yeo", "Inhi Kim"],
-    "venue": "International Co-operation on Theories and Concepts in Traffic Safety",
-    "year": 2024,
-    "type": "conference",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
+    "venue": "International Cooperation on Theories and Concepts in Traffic Safety (ICTCT)"
   },
   {
-    "title": "A Comprehensive Dynamic Spatial-Temporal Deep Learning Framework for Predicting Traffic Speed based on Large-Scale Road Networks",
-    "authors": ["**Tengfeng Lin**", "Peijia Pok", "Hwasoo Yeo"],
-    "venue": "34th KKHTCNN Symposium on Civil Engineering",
-    "year": 2023,
-    "type": "conference",
-    "badge": null,
-    "links": {
-      "pdf": null,
-      "code": null,
-      "project": null
-    }
+    "id": "travel-surveys",
+    "group": "Manuscripts in preparation",
+    "authors": "Kervin Joshua Lucas, Tengfeng Lin, Junyuk Lee, and Inhi Kim",
+    "year": "2026",
+    "title": "Axiom-Compliant Repair of Household Travel Survey Records with Neurosymbolic Imputation",
+    "corresponding": [
+      "Inhi Kim"
+    ],
+    "status": "In preparation"
   }
 ]

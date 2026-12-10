@@ -1,52 +1,34 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import NewsTimeline from '../components/NewsTimeline.astro';
+import ProfileIntro from '../components/ProfileIntro.astro';
+import PublicationCard from '../components/PublicationCard.astro';
 import profile from '../data/profile.json';
-
-const baseUrl = import.meta.env.BASE_URL;
-const withBase = (path: string) => `${baseUrl.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
+import research from '../data/research.json';
+import publications from '../data/publications.json';
+import { withBase } from '../lib/paths';
+const spotlight = research.filter(topic => ['f2crowd', 'cyclist-safety'].includes(topic.id));
+const selected = publications.filter(paper => ['crowdsph', 'crash-risk', 'pedestrian-conflicts'].includes(paper.id));
 ---
-
-<PageLayout title={`${profile.name} - Home`} description={profile.bio}>
-  {profile.status && (
-    <div class="mb-6 rounded-lg border border-[var(--color-accent)]/30 bg-[var(--color-accent)]/5 px-4 py-3 text-sm">
-      <span class="font-medium text-[var(--color-accent-dark)]">Status:</span> {profile.status}
-    </div>
-  )}
-
-  <div class="mb-6 rounded-lg bg-[var(--color-surface)] px-4 py-3">
-    <p class="text-sm">
-      <span class="font-medium text-[var(--color-primary)]">Research Interests:</span>{' '}
-      {profile.researchInterests.join(', ')}.
-    </p>
-  </div>
-
-  <div class="mb-8 leading-relaxed text-[var(--color-text)]">
+<PageLayout title={`${profile.name} · Academic homepage`} description={profile.bio}>
+  <ProfileIntro />
+  <div class="bio">
     <p>{profile.bio}</p>
+    <p>I am a doctoral candidate at KAIST, advised by <a href={profile.advisorUrl}>{profile.advisor}</a>. I hold a master’s degree from KAIST and a bachelor’s degree from the Technion, both in civil and environmental engineering.</p>
   </div>
-
-  <div class="mb-8">
-    <h5 class="mb-2 text-sm font-semibold text-[var(--color-primary)]">Find my works:</h5>
-    <div class="flex flex-wrap gap-2">
-      <a href={withBase('/publications/')} class="rounded-full border border-[var(--color-accent)] px-4 py-1.5 text-sm font-medium text-[var(--color-accent-dark)] transition-colors hover:bg-[var(--color-accent)] hover:text-white no-underline">
-        Publications
-      </a>
-      <a href={withBase('/research/')} class="rounded-full border border-[var(--color-accent)] px-4 py-1.5 text-sm font-medium text-[var(--color-accent-dark)] transition-colors hover:bg-[var(--color-accent)] hover:text-white no-underline">
-        Research
-      </a>
-      <a href={withBase('/projects/')} class="rounded-full border border-[var(--color-accent)] px-4 py-1.5 text-sm font-medium text-[var(--color-accent-dark)] transition-colors hover:bg-[var(--color-accent)] hover:text-white no-underline">
-        Projects
-      </a>
+  <section class="home-section" aria-labelledby="research-heading">
+    <div class="section-heading"><h2 id="research-heading">Research highlights</h2><a href={withBase('/research/')}>All research <span aria-hidden="true">→</span></a></div>
+    <div class="highlights">
+      {spotlight.map(topic => (
+        <a class="highlight" href={withBase(`/research/#${topic.id}`)}>
+          <div class="highlight-art"><img src={withBase(`/images/research/${topic.id}.webp`)} alt="" width={topic.width} height={topic.height} /></div>
+          <h3>{topic.title} <span aria-hidden="true">↗</span></h3>
+          <p>{topic.subtitle}</p>
+        </a>
+      ))}
     </div>
-  </div>
-
-  <NewsTimeline />
-
-  <section class="mt-8 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
-    <h5 class="mb-2 text-sm font-bold text-[var(--color-primary)]">Mailing Address</h5>
-    <p class="text-sm text-[var(--color-text-secondary)]">
-      {profile.affiliation}<br />
-      {profile.address}
-    </p>
+  </section>
+  <section class="home-section" aria-labelledby="papers-heading">
+    <div class="section-heading"><h2 id="papers-heading">Selected publications</h2><a href={withBase('/publications/')}>All publications <span aria-hidden="true">→</span></a></div>
+    <ul class="papers">{selected.map(paper => <PublicationCard paper={paper} linkToRecord />)}</ul>
   </section>
 </PageLayout>

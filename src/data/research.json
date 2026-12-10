@@ -1,30 +1,68 @@
 [
   {
-    "title": "Deep Learning for Pedestrian Safety",
-    "description": "Developing trajectory prediction and surrogate safety measurement methods to evaluate pedestrian potential risk at non-signalized intersections.",
-    "image": "/images/research-placeholder.svg",
-    "keywords": ["Pedestrian Safety", "Trajectory Prediction", "Surrogate Safety"],
+    "id": "f2crowd",
+    "title": "F2Crowd",
+    "subtitle": "Anticipating encounters in sparse crowds",
+    "summary": "How early does a pedestrian change direction to avoid someone approaching? We predict neighbors’ paths and translate the time to first contact into an avoidance force. Updating that force at every step produces a closed-loop simulation.",
+    "caption": "A forecast of the next encounter determines when an avoidance force enters the motion update.",
+    "alt": "F2Crowd framework showing predicted paths, time to first contact, and the resulting interaction force.",
+    "width": 1353,
+    "height": 553,
     "papers": [
-      { "title": "Evaluation of Pedestrian Future Conflict at Non-signalized Intersections based on Probabilistic Trajectory Prediction", "url": "" },
-      { "title": "Predicted Lane-based Time to Collision: A Novel Surrogate Safety Measure for Pedestrian Potential Risk Evaluation at Non-Signalized Intersections", "url": "" }
+      "f2crowd"
     ]
   },
   {
-    "title": "Spatiotemporal Transportation Data Modeling",
-    "description": "Building spatial-temporal deep learning frameworks for large-scale road network speed prediction and mobility analytics under data sparsity.",
-    "image": "/images/research-placeholder.svg",
-    "keywords": ["Spatiotemporal Modeling", "Traffic Speed Prediction", "Variational Autoencoder"],
+    "id": "crowdsph",
+    "title": "CrowdSPH",
+    "subtitle": "Learning pressure in dense crowds",
+    "summary": "Near a narrow exit, a pedestrian’s next step depends on how much space is left around them. Our model learns how density translates into pressure from observed trajectories, then combines that pressure with the pull of the exit and the effect of walls.",
+    "caption": "The learned density and pressure pathways feed into the update of each pedestrian’s motion.",
+    "alt": "CrowdSPH architecture showing a shared encoder, learned density, an equation of state, and a pressure force.",
+    "width": 2284,
+    "height": 1445,
     "papers": [
-      { "title": "A Comprehensive Dynamic Spatial-Temporal Deep Learning Framework for Predicting Traffic Speed based on Large-Scale Road Networks", "url": "" }
+      "crowdsph"
     ]
   },
   {
-    "title": "Generative AI and Mobility Safety",
-    "description": "Applying deep learning and probabilistic modeling to transportation safety analysis, including crash risk estimation and motion heterogeneity modeling.",
-    "image": "/images/research-placeholder.svg",
-    "keywords": ["Crash Risk Estimation", "Probabilistic Modeling", "Transportation AI"],
+    "id": "pedestrian-conflicts",
+    "title": "Predicting pedestrian conflicts",
+    "subtitle": "Pedestrian–vehicle interactions at intersections",
+    "summary": "A pedestrian and a turning vehicle may reach the same lane at different times. My doctoral work uses predicted arrival times and distributions of possible paths to estimate when that encounter could become a conflict.",
+    "caption": "The dissertation links lane-level arrival times, probabilistic trajectories, and crash risk estimation.",
+    "alt": "Dissertation overview linking CCTV trajectories to deterministic PLTTC, probabilistic SPTTC, and PLGT with extreme value theory.",
+    "width": 3900,
+    "height": 2328,
     "papers": [
-      { "title": "Integrating Deep Learning-Based Motion Prediction into Extreme Value Theory: Incorporating Motion Heterogeneity and Interaction Behavior into Crash Risk Estimation", "url": "" }
+      "pedestrian-conflicts",
+      "lane-based-ttc"
+    ]
+  },
+  {
+    "id": "crash-risk",
+    "title": "Estimating crash risk from conflicts",
+    "subtitle": "Motion prediction and extreme value theory",
+    "summary": "Crashes are rare, but near misses occur often enough to study. We combine predicted pedestrian–vehicle gaps with signal timing and extreme value models to estimate crash risk at signalized intersections.",
+    "caption": "Video tracking, conflict extraction, signal timing, and extreme value modeling form the four stages of the analysis.",
+    "alt": "Four-stage workflow from CCTV trajectories through predicted lane-based gap time to a cycle-level crash risk estimate.",
+    "width": 2400,
+    "height": 914,
+    "papers": [
+      "crash-risk"
+    ]
+  },
+  {
+    "id": "cyclist-safety",
+    "title": "Cyclist safety in virtual traffic",
+    "subtitle": "Perceived safety and traffic conflicts",
+    "summary": "When does a rider feel safe even as a vehicle draws close? In a collaborative cycling study, we aligned EEG recordings from a bicycle simulator with traffic conflicts and street features extracted from the rider’s view.",
+    "caption": "The bicycle simulator brings the traffic scene, the rider’s perspective, and EEG measurements into the same experiment.",
+    "alt": "Illustration of a cyclist in a bicycle simulator connected to virtual traffic, street-view video, and brain activity measurements.",
+    "width": 2400,
+    "height": 1335,
+    "papers": [
+      "cyclist-safety"
     ]
   }
 ]

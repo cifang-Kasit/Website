@@ -1,0 +1,15 @@
+---
+import profile from '../data/profile.json';
+import SocialLinks from './SocialLinks.astro';
+import { withBase } from '../lib/paths';
+---
+<section class="profile-intro" aria-labelledby="profile-name">
+  <img class="portrait" src={withBase(profile.photo)} width="591" height="827" alt={`Portrait of ${profile.name}`} fetchpriority="high" />
+  <div>
+    <h1 id="profile-name">{profile.name} <span lang="zh-Hans">{profile.nativeName}</span></h1>
+    <p class="role">{profile.title} · {profile.school}</p>
+    <p class="affiliation">{profile.affiliation}<br />{profile.location}</p>
+    <a class="email" href={`mailto:${profile.email}`}>{profile.email}</a>
+    <SocialLinks />
+  </div>
+</section>

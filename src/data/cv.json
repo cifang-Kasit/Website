@@ -1,0 +1,61 @@
+{
+  "awards": [
+    {
+      "title": "Outstanding Paper Award",
+      "institution": "Korean ITS Society Spring Conference",
+      "date": "2024"
+    },
+    {
+      "title": "5th AI BIGDATA Global Scholarship",
+      "institution": "Daewoong Foundation",
+      "date": "2023"
+    },
+    {
+      "title": "AI Big Data Scholarship",
+      "institution": "Daewoong Foundation",
+      "date": "2022"
+    },
+    {
+      "title": "3rd Place, TRANSFOR22 Data Competition",
+      "institution": "Transportation Research Board AED50 Committee",
+      "date": "Jan. 2022"
+    },
+    {
+      "title": "Dean's List and Scholarships",
+      "institution": "Technion – Israel Institute of Technology",
+      "date": "2016 - 2018"
+    }
+  ],
+  "teaching": [
+    {
+      "title": "Guest Lecturer (Summer Program)",
+      "institution": "NSF IRES US-Korea Summer Program",
+      "location": "KAIST",
+      "dates": "Jul. 2024",
+      "detail": "Lecture: 'Proactive Pedestrian Risk Prediction at Intersections Based on Predicted Surrogate Safety Measurements' (invited by Prof. Hwasoo Yeo), covering computer-vision-based trajectory extraction, pedestrian motion prediction, and proactive conflict evaluation."
+    },
+    {
+      "title": "Teaching Assistant (Graduate Course)",
+      "course": "Scientific Writing",
+      "location": "KAIST",
+      "dates": "Sep. 2023 - Dec. 2023",
+      "detail": "Mentored graduate students in academic writing, provided detailed manuscript feedback, guided revisions, and assessed written assignments using course rubrics."
+    }
+  ],
+  "committee": {
+    "title": "Technical Program Committee Member (Reviewer)",
+    "institution": "The 15th Asia-Pacific Conference on Transportation and the Environment (APTE), Jeju, Republic of Korea",
+    "dates": "2026"
+  },
+  "reviewerFor": [
+    "IEEE Transactions on Intelligent Transportation Systems",
+    "Transportation Research Board (TRB) Annual Meeting",
+    "Frontiers in Future Transportation"
+  ],
+  "patent": {
+    "title": "Method and System for Evaluating Future Pedestrian Conflicts at Non-Signalized Intersections Based on Probabilistic Trajectory Prediction",
+    "inventors": "Inhi Kim and Tengfeng Lin",
+    "number": "KR 10-2024-0185839",
+    "date": "Dec. 13, 2024"
+  }
+}

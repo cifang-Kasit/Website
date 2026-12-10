@@ -1,46 +1,26 @@
 [
   {
-    "title": "Crack Severity Detection from Mobile Infrastructure Images",
-    "description": "Developed a crack severity detection module for intelligent road and traffic situation detection using mobile infrastructure image sensors.",
-    "image": "/images/project-placeholder.svg",
-    "tags": ["Computer Vision", "Road Safety", "Deep Learning"],
-    "links": {
-      "github": null,
-      "demo": null,
-      "paper": null
-    }
+    "title": "Development of a Physical AI and Infrastructure-Centric AV Control Framework for Mixed-Autonomy Traffic Environments",
+    "dates": "Mar. 2026 – Present",
+    "funding": "National Research Foundation of Korea",
+    "responsibility": "Developing a data-driven microscopic crowd simulation model to reproduce panic-driven evacuation scenarios for robot path-planning algorithm development and evaluation."
   },
   {
-    "title": "NPU-based Time-series Big-data Deep Learning Framework",
-    "description": "Contributed to an integrated software framework for NPU-based computation of time-series deep learning applications.",
-    "image": "/images/project-placeholder.svg",
-    "tags": ["NPU", "Time-series", "Big Data"],
-    "links": {
-      "github": null,
-      "demo": null,
-      "paper": null
-    }
+    "title": "Development of Virtual Environment and Demonstration Technology for Automated Driving Based on Metaverse",
+    "dates": "Mar. 2024 – Present",
+    "funding": "Korea Agency for Infrastructure Technology Advancement",
+    "responsibility": "Developing traffic conflict measures for autonomous-vehicle safety assessment in metaverse-based virtual test environments."
   },
   {
-    "title": "C-ITS Large-scale Data Processing Algorithms",
-    "description": "Built large-scale C-ITS data processing algorithms and implemented most of the module code (29 out of 35).",
-    "image": "/images/project-placeholder.svg",
-    "tags": ["C-ITS", "Data Processing", "Algorithm Development"],
-    "links": {
-      "github": null,
-      "demo": null,
-      "paper": null
-    }
+    "title": "NPU-Based Software Framework for Time-Series Big-Data Deep-Learning Applications",
+    "dates": "Jun. 2023 – Sep. 2023",
+    "funding": "Institute for Information & Communications Technology Planning & Evaluation",
+    "responsibility": "Developed vehicle trajectory and velocity prediction components."
   },
   {
-    "title": "Pedestrian Safety Risk Evaluation Framework",
-    "description": "A deep learning framework that evaluates pedestrian potential risk at non-signalized intersections using predicted surrogate safety metrics.",
-    "image": "/images/project-placeholder.svg",
-    "tags": ["Trajectory Prediction", "Transportation Safety", "Surrogate Safety"],
-    "links": {
-      "github": null,
-      "demo": null,
-      "paper": null
-    }
+    "title": "Mobile-Infrastructure Image Sensing for Intelligent Road and Traffic Condition Detection",
+    "dates": "Sep. 2022 – Apr. 2023",
+    "funding": "Institute for Information & Communications Technology Planning & Evaluation",
+    "responsibility": "Led development of computer-vision methods for road-crack severity detection."
   }
 ]

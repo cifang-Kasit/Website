@@ -36,10 +36,10 @@ function runChecks(phaseId) {
       },
     ],
     'phase4-responsive': [
-      () => /mobile-menu-btn/.test(read('src/components/Header.astro')) || 'Mobile menu button not found in header.',
-      () => /aria-expanded/.test(read('src/components/Header.astro')) || 'Header should expose `aria-expanded`.',
-      () => /sm:flex-row/.test(read('src/components/NewsItem.astro')) || 'News timeline does not include small-screen layout refinement.',
-      () => /lg:sticky/.test(read('src/layouts/PageLayout.astro')) || 'Sticky sidebar rule missing in page layout.',
+      () => /aria-label="Primary"/.test(read('src/components/Header.astro')) || 'Primary navigation label is missing.',
+      () => /aria-current/.test(read('src/components/Header.astro')) || 'Active page is not identified.',
+      () => /@media \(max-width: 29rem\)/.test(read('src/styles/global.css')) || 'Small-screen navigation layout is missing.',
+      () => /name="viewport"/.test(read('src/layouts/BaseLayout.astro')) || 'Viewport declaration is missing.',
     ],
     'phase4-seo': [
       () => /rel="canonical"/.test(read('src/layouts/BaseLayout.astro')) || 'Canonical tag missing from BaseLayout.',
@@ -72,7 +72,7 @@ function runChecks(phaseId) {
         const hasPlaceholder = dataFiles.some((file) => !notPlaceholder(read(file)));
         return !hasPlaceholder || 'One or more data files still contain placeholder values.';
       },
-      () => exists('public/images/profile.svg') || 'Profile image asset is missing.',
+      () => exists('public' + safeJson('src/data/profile.json').photo) || 'Profile image asset is missing.',
     ],
   };
 

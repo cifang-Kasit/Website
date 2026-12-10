@@ -1,49 +1,25 @@
 ---
-interface Paper {
-  title: string;
-  url: string;
-}
-
-interface Props {
-  title: string;
-  description: string;
-  image: string;
-  keywords: string[];
-  papers: Paper[];
-}
-
-const { title, description, image, keywords, papers } = Astro.props;
-const baseUrl = import.meta.env.BASE_URL;
-const withBase = (path: string) => `${baseUrl.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
+import research from '../data/research.json';
+import publications from '../data/publications.json';
+import { withBase } from '../lib/paths';
+interface Props { topic: (typeof research)[number]; }
+const { topic } = Astro.props;
+const src = withBase(`/images/research/${topic.id}.png`);
+const papers = topic.papers.flatMap(id => publications.filter(p => p.id === id));
 ---
-
-<div class="overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] transition-shadow hover:shadow-lg">
-  <img src={withBase(image)} alt={title} class="h-48 w-full object-cover" />
-  <div class="p-5">
-    <h3 class="mb-2 text-lg font-bold text-[var(--color-primary)]">{title}</h3>
-    <p class="mb-3 text-sm leading-relaxed text-[var(--color-text-secondary)]">{description}</p>
-
-    <div class="mb-3 flex flex-wrap gap-1.5">
-      {keywords.map((kw) => (
-        <span class="rounded-full bg-[var(--color-accent)]/10 px-2.5 py-0.5 text-xs font-medium text-[var(--color-accent-dark)]">
-          {kw}
-        </span>
-      ))}
-    </div>
-
-    {papers.length > 0 && (
-      <div class="border-t border-[var(--color-border)] pt-3">
-        <p class="mb-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-text-secondary)]">Related Papers</p>
-        <ul class="space-y-1">
-          {papers.map((paper) => (
-            <li class="text-sm">
-              <a href={paper.url} target="_blank" rel="noopener noreferrer" class="hover:text-[var(--color-accent)]">
-                {paper.title}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    )}
-  </div>
-</div>
+<article class="research-study" id={topic.id}>
+  <h2>{topic.title}</h2>
+  <p class="study-subtitle">{topic.subtitle}</p>
+  <p class="study-summary">{topic.summary}</p>
+  <figure>
+    <a class="figure-link" href={src} aria-label={`Open the full-size framework for ${topic.title}`}>
+      <img src={src.replace('.png', '.webp')} width={topic.width} height={topic.height} alt={topic.alt} loading="lazy" />
+    </a>
+    <figcaption>{topic.caption} <a href={src}>Full size <span aria-hidden="true">↗</span></a></figcaption>
+  </figure>
+  <ul class="study-papers" aria-label="Related publications">{papers.map(p => (
+    <li><a href={p.doi || withBase(`/publications/#${p.id}`)}>{p.title}</a>
+      <span>{p.venue?.includes('AAAI-27') ? 'AAAI-27' : p.venue} · {p.year}{p.status && ` · ${p.status}`}</span>
+    </li>
+  ))}</ul>
+</article>

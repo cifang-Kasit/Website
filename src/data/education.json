@@ -1,23 +1,26 @@
 [
   {
-    "school": "Korea Advanced Institute of Science and Technology (KAIST)",
-    "degree": "Ph.D. in Civil and Environmental Engineering",
-    "period": "2022.06 - Present",
-    "description": "Doctoral student.",
-    "advisor": "Prof. Inhi Kim"
+    "degree": "Ph.D. Candidate",
+    "institution": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "school": "Cho Chun Shik Graduate School of Mobility",
+    "dates": "Sep. 2022 – Feb. 2027 (expected)",
+    "advisor": "Prof. Inhi Kim",
+    "thesis": "Conflict Measures from Learned Motion Prediction for Pedestrian Safety at Intersections"
   },
   {
-    "school": "Korea Advanced Institute of Science and Technology (KAIST)",
     "degree": "M.S. in Civil and Environmental Engineering",
-    "period": "2020.08 - 2022.06",
-    "description": "Dissertation: Framework for Pedestrian Safety Index Analyze Using Surrogate Safety Measurement from CCTV Dataset.",
-    "advisor": "Prof. Hwasoo Yeo"
+    "institution": "KAIST",
+    "school": null,
+    "dates": "Aug. 2020 – Jun. 2022",
+    "advisor": "Prof. Hwasoo Yeo",
+    "thesis": "Evaluation of Vulnerable Pedestrian Potential Risk at Intersection Based on Predicted Arrival Time Using Deep Learning Methods"
   },
   {
-    "school": "Israel Institute of Technology (Technion)",
-    "degree": "Bachelor of Civil and Environmental Engineering",
-    "period": "2016.08 - 2020.08",
-    "description": "Overall GPA: 89.6 / 100.",
-    "advisor": null
+    "degree": "B.S. in Civil and Environmental Engineering",
+    "institution": "Technion – Israel Institute of Technology",
+    "school": null,
+    "dates": "Aug. 2016 – Aug. 2020",
+    "advisor": null,
+    "thesis": null
   }
 ]
