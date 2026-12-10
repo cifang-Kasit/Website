@@ -3,16 +3,16 @@ import PageLayout from '../layouts/PageLayout.astro';
 import PublicationCard from '../components/PublicationCard.astro';
 import profile from '../data/profile.json';
 import publications from '../data/publications.json';
-const sections = ['Journal articles', 'Conference papers', 'Conference presentations', 'Manuscripts under review'];
+const sections = ['Journal articles', 'Conference Proceedings', 'Conference presentations', 'Manuscripts under review'];
 const anchor = (s: string) => s.toLowerCase().replaceAll(' ', '-');
 ---
-<PageLayout title={`Publications · ${profile.name}`} description="Journal articles, conference papers, presentations, and manuscripts by Tengfeng Lin.">
+<PageLayout title={`Publications · ${profile.name}`} description="Journal articles, conference proceedings, presentations, and manuscripts by Tengfeng Lin.">
   <div class="page-heading"><h1>Publications</h1><a href={profile.scholar}>Google Scholar <span aria-hidden="true">↗</span></a></div>
   <nav aria-label="Publication categories" class="section-links">{sections.map(s => <a href={`#${anchor(s)}`}>{s}</a>)}</nav>
   <p class="legend">* Corresponding author</p>
   {sections.map(group => (
     <section class="content-section" id={anchor(group)}>
-      <h2>{group}</h2>
+      <h2 id={group === 'Conference Proceedings' ? 'conference-papers' : undefined}>{group}</h2>
       <ul class="papers">{publications.filter(p => p.group === group).map(paper => <PublicationCard paper={paper} />)}</ul>
     </section>
   ))}

@@ -12,7 +12,7 @@
 }
 
 :root {
-  --melon: #FFD5B1;
+  --melon: #FFE0C6;
   --emphasis-red: #A52B25;
   --rule: color-mix(in srgb, var(--color-accent) 46%, var(--melon));
 }

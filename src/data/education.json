@@ -21,6 +21,10 @@
     "school": null,
     "dates": "Aug. 2016 – Aug. 2020",
     "advisor": null,
+    "internshipAdvisor": {
+      "name": "Prof. Tomer Toledo",
+      "url": "https://cee.technion.ac.il/en/members/toledo-en/"
+    },
     "thesis": null
   }
 ]

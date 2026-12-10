@@ -1,7 +1,7 @@
 [
   {
     "id": "f2crowd",
-    "group": "Conference papers",
+    "group": "Conference Proceedings",
     "authors": "Tengfeng Lin, Donghyun Kwon, Chuanbo Hua, Yeji Yoo, Majid Sarvi, and Inhi Kim",
     "year": "2027",
     "title": "F2Crowd: Forecast-Guided Interaction Forces for Crowd Simulation",
@@ -13,7 +13,7 @@
   },
   {
     "id": "crowdsph",
-    "group": "Conference papers",
+    "group": "Conference Proceedings",
     "authors": "Tengfeng Lin, Chuanbo Hua, Lurong Xu, Seunghee Park, Majid Sarvi, and Inhi Kim",
     "year": "2027",
     "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",

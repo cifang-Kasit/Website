@@ -17,6 +17,7 @@ import { withBase } from '../lib/paths';
         <div><h3>{edu.degree}</h3>
           <p>{edu.school && <>{edu.school}<br /></>}{edu.institution}</p>
           {edu.advisor && <p class="detail">Advised by {edu.advisor}</p>}
+          {edu.internshipAdvisor && <p class="detail">Undergraduate internship advisor · <a href={edu.internshipAdvisor.url}>{edu.internshipAdvisor.name}</a></p>}
           {edu.thesis && <p class="thesis"><cite>{edu.thesis}</cite></p>}
         </div>
       </li>
