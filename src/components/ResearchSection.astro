@@ -18,7 +18,7 @@ const papers = topic.papers.flatMap(id => publications.filter(p => p.id === id))
     <figcaption>{topic.caption} <a href={src}>Full size <span aria-hidden="true">↗</span></a></figcaption>
   </figure>
   <ul class="study-papers" aria-label="Related publications">{papers.map(p => (
-    <li><a href={p.doi || withBase(`/publications/#${p.id}`)}>{p.title}</a>
+    <li><a href={p.doi || p.arxiv || withBase(`/publications/#${p.id}`)}>{p.title}</a>
       <span>{p.venue?.includes('AAAI-27') ? 'AAAI-27' : p.venue} · {p.year}{p.status && ` · ${p.status}`}</span>
     </li>
   ))}</ul>

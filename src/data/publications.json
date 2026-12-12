@@ -5,6 +5,7 @@
     "authors": "Tengfeng Lin, Donghyun Kwon, Chuanbo Hua, Yeji Yoo, Majid Sarvi, and Inhi Kim",
     "year": "2027",
     "title": "F2Crowd: Forecast-Guided Interaction Forces for Crowd Simulation",
+    "arxiv": "https://arxiv.org/abs/2612.14383",
     "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)",
     "corresponding": [
       "Inhi Kim"
@@ -17,6 +18,7 @@
     "authors": "Tengfeng Lin, Chuanbo Hua, Lurong Xu, Seunghee Park, Majid Sarvi, and Inhi Kim",
     "year": "2027",
     "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
+    "arxiv": "https://arxiv.org/abs/2612.14653",
     "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)",
     "corresponding": [
       "Inhi Kim"

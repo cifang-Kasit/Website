@@ -17,7 +17,7 @@ const authors = paper.authors.split(/(, and | and |, )/);
     <p class="authors">{authors.map(name => (
       <>{name === profile.name ? <strong>{name}</strong> : name}{!linkToRecord && paper.corresponding?.includes(name) && <sup>*</sup>}</>
     ))}</p>
-    <p class="citation"><cite>{paper.venue}</cite>{paper.details && `, ${paper.details}`}{paper.status && <span class="paper-status">{paper.status}</span>}</p>
+    <p class="citation"><cite>{paper.venue}</cite>{paper.details && `, ${paper.details}`}{paper.status && <span class="paper-status">{paper.status}</span>}{paper.arxiv && <> · <a href={paper.arxiv} aria-label={`arXiv preprint of ${paper.title}`}>arXiv</a></>}</p>
     {framework && <a class="framework-ref" href={withBase(`/research/#${framework.id}`)}>Research framework <span aria-hidden="true">→</span></a>}
   </div>
 </li>
