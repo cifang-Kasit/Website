@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12",
+    "lead": "I was selected for the AAAI-27 Student Scholarship and Volunteer Program.",
+    "works": [],
+    "text": ""
+  },
+  {
+    "date": "2026-12",
+    "lead": "I presented our poster on PhysMamba-Flow for crowd simulation at",
+    "works": [
+      {
+        "label": "HKSTS 2026",
+        "href": "https://hksts.org/en/conference/30th_conference/"
+      }
+    ],
+    "text": "in Hong Kong.",
+    "photo": {
+      "src": "/images/hksts-2026.webp",
+      "alt": "Tengfeng Lin beside the PhysMamba-Flow poster at HKSTS 2026 in Hong Kong"
+    }
+  },
+  {
+    "date": "2026-12",
     "lead": "",
     "works": [
       {
@@ -14,29 +35,6 @@
     ],
     "emphasis": "were accepted",
     "text": "at the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)."
-  },
-  {
-    "date": "2026-12",
-    "lead": "Our",
-    "works": [
-      {
-        "label": "manuscript on repairing household travel survey records",
-        "href": "/publications/#travel-surveys"
-      }
-    ],
-    "emphasis": "is under review.",
-    "text": ""
-  },
-  {
-    "date": "2026-12",
-    "lead": "Our PhysMamba-Flow paper was accepted for",
-    "works": [
-      {
-        "label": "HKSTS 2026",
-        "href": "https://hksts.org/en/conference/30th_conference/"
-      }
-    ],
-    "text": "in Hong Kong on December 14–15."
   },
   {
     "date": "2026-11",

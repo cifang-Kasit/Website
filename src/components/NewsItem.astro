@@ -10,5 +10,36 @@ const dateLabel = new Intl.DateTimeFormat('en', { month: 'short', year: 'numeric
   <time datetime={item.date}>{dateLabel}</time>
   <p>{item.lead && `${item.lead} `}{item.works.map((work, i) => (
     <>{i > 0 && ' and '}<a href={work.href.startsWith('/') ? withBase(work.href) : work.href}>{work.label}</a></>
-  ))}{item.emphasis && <>{' '}<strong class="news-emphasis">{item.emphasis}</strong></>}{item.text && ` ${item.text}`}</p>
+  ))}{item.emphasis && <>{' '}<strong class="news-emphasis">{item.emphasis}</strong></>}{item.text && ` ${item.text}`}
+    {item.photo && <>{' '}<a class="news-photo" href={withBase(item.photo.src)} aria-haspopup="dialog" aria-label={`Photo of ${item.photo.alt}`}>[Photo]</a></>}
+  </p>
+  {item.photo && (
+    <dialog aria-label={item.photo.alt}>
+      <form method="dialog"><button aria-label="Close photo">×</button></form>
+      <img src={withBase(item.photo.src)} alt={item.photo.alt} loading="lazy" />
+    </dialog>
+  )}
 </li>
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('a.news-photo').forEach(link => {
+    const dialog = link.closest('li')?.querySelector('dialog');
+    if (!dialog?.showModal) return;
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      dialog.showModal();
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+  });
+</script>
+<style>
+  dialog { margin: auto; padding: 0; border: 0; border-radius: 8px; }
+  dialog::backdrop { background: rgb(0 0 0 / 75%); }
+  dialog img { display: block; max-width: 92vw; max-height: 90dvh; }
+  dialog button {
+    position: absolute; top: 8px; right: 8px; width: 40px; height: 40px;
+    border-radius: 50%; background: #222d; color: white; font-size: 26px; cursor: pointer;
+  }
+</style>
